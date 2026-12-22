@@ -1,4 +1,4 @@
-transformers==5.10.1
+transformers==5.25.0
 torch==2.13.0
 pytube==15.0.0
 moviepy==1.0.3
